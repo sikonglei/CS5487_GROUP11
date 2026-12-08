@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+temp/
+runtime/
+wheelhouse/
+cache/
+reproduced*/
+digits4000.mat
+digits4000_txt/
+digits4000_txt.zip

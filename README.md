@@ -54,3 +54,4 @@ See [RESULTS.md](RESULTS.md) for timings, error analysis, and the exact settings
 | `predict.py` | Single-image command / 单张图片预测 |
 
 HOG follows the descriptor from [Dalal and Triggs](https://doi.org/10.1109/CVPR.2005.177), adapted for 28 × 28 digits. Models use [scikit-learn](https://jmlr.org/papers/v12/pedregosa11a.html). / HOG 根据 Dalal 和 Triggs 的方法调整至 28 × 28 图片，分类模型使用 scikit-learn。
+
